@@ -1,0 +1,66 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Data files (uncomment if you don't want to upload datasets)
+# data/
+# datasets/
+# *.csv
+# *.xlsx
+
+# Model files (uncomment if large)
+# *.pt
+# *.pth
+# *.h5
+# *.pkl
+# *.joblib
+
+# Streamlit
+.streamlit/secrets.toml
