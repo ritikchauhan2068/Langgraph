@@ -6,10 +6,6 @@ from backend import chatbot
 from langchain_core.messages import HumanMessage, AIMessage
 
 
-# =====================================================
-# 1. PAGE CONFIGURATION
-# =====================================================
-
 st.set_page_config(
     page_title="My AI Chatbot",
     page_icon="🤖",
